@@ -9,3 +9,4 @@ per_person = total / people
 print(f"\nTip: {tip:.2f}")
 print(f"Total with tip: {total:.2f}")
 print(f"Each person pays: {per_person:.2f}")
+print("hi hellow..")
